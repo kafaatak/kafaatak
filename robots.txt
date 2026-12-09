@@ -1,0 +1,6 @@
+# كفاءتك — robots.txt
+User-agent: *
+Allow: /
+Disallow: /policies.html
+
+Sitemap: https://kafaatak.github.io/kafaatak/sitemap.xml
